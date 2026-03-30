@@ -1,0 +1,309 @@
+/* ===================== GLOBAL BACKGROUND ===================== */
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  background:
+    radial-gradient(circle at 20% 20%, #1b2c55 0%, transparent 40%),
+    radial-gradient(circle at 80% 10%, #2a1f5a 0%, transparent 45%),
+    linear-gradient(180deg, #070f24 0%, #030712 100%);
+  color: #e6ecff;
+}
+
+
+/* ===================== APP CONTAINER ===================== */
+
+.app {
+  max-width: 1200px;
+  margin: auto;
+  padding: 24px;
+}
+
+
+/* ===================== HEADER ===================== */
+
+.header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.header h1 {
+  font-weight: 600;
+  letter-spacing: .5px;
+  color: #ffffff;
+}
+
+.header p {
+  opacity: .6;
+}
+
+
+/* ===================== GRID LAYOUT ===================== */
+
+.layout {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+
+/* ===================== GLASS PANELS ===================== */
+
+.panel {
+  background: rgba(20, 32, 68, 0.45);
+  backdrop-filter: blur(14px);
+  border-radius: 16px;
+
+  border: 1px solid rgba(120, 160, 255, 0.15);
+
+  box-shadow:
+    inset 0 0 0 1px rgba(255,255,255,.03),
+    0 10px 35px rgba(0,0,0,.35);
+
+  padding: 22px;
+}
+
+
+/* ===================== FIELD LABELS ===================== */
+
+.field {
+  margin-bottom: 16px;
+}
+
+label {
+  display: block;
+  font-size: 13px;
+  opacity: .65;
+  margin-bottom: 6px;
+}
+
+
+/* ===================== INPUTS ===================== */
+
+select,
+input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+
+  border: 1px solid rgba(120,160,255,.25);
+
+  background: rgba(10,18,45,.6);
+  color: white;
+
+  outline: none;
+}
+
+select:focus,
+input:focus {
+  border-color: #6aa8ff;
+}
+
+
+/* ===================== BUTTON BASE ===================== */
+
+button {
+  width: 100%;
+  padding: 10px;
+
+  border-radius: 12px;
+  border: none;
+
+  font-weight: 500;
+  letter-spacing: .4px;
+
+  cursor: pointer;
+
+  transition: all .18s ease;
+}
+
+
+/* ===================== BUTTON VARIANTS ===================== */
+
+.success {
+  background: linear-gradient(135deg,#3bd48f,#19b874);
+  color: #06281a;
+}
+
+.secondary {
+  background: rgba(90,130,255,.15);
+  color: #cfe1ff;
+}
+
+.danger {
+  background: linear-gradient(135deg,#ff6a7a,#ff3d5c);
+  color: white;
+}
+
+
+/* ===================== BUTTON HOVER ===================== */
+
+button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(0,0,0,.25);
+}
+
+
+/* ===================== UNIFORM ACTION BUTTON SPACING ===================== */
+
+#rollDice,
+#startRound,
+#revealForLeader,
+#markCorrect,
+#markIncorrect {
+  margin-top: 10px;
+}
+
+
+/* ===================== LEADER DISPLAY ===================== */
+
+.leader-box {
+  padding: 10px;
+  border-radius: 10px;
+
+  background: rgba(30,50,110,.5);
+
+  border: 1px solid rgba(140,180,255,.25);
+
+  font-weight: 600;
+}
+
+
+/* ===================== TIMER ===================== */
+
+#timerDisplay {
+  font-size: 34px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #8fb3ff;
+}
+
+
+/* ===================== QUESTION TEXT ===================== */
+
+#questionText {
+  font-size: 18px;
+  line-height: 1.4;
+  margin-bottom: 14px;
+}
+
+
+/* ===================== SCOREBOARD TABLE ===================== */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+
+/* HEADER ROW */
+
+thead th {
+  font-size: 13px;
+  opacity: .6;
+  padding-bottom: 10px;
+}
+
+
+/* PLAYER ROWS */
+
+tbody tr {
+  border-bottom: 1px solid rgba(120,160,255,.12);
+}
+
+tbody tr:last-child {
+  border-bottom: none;
+}
+
+
+/* TABLE CELLS */
+
+td {
+  padding: 10px 0;
+}
+
+
+/* ALTERNATING ROW STYLE */
+
+tbody tr:nth-child(even) {
+  background: rgba(90,130,255,.04);
+}
+
+
+/* ===================== RESET BUTTON GROUP ===================== */
+
+.panel button.secondary {
+  margin-top: 12px;
+}
+
+.panel button.danger {
+  margin-top: 8px;
+}
+
+
+/* ===================== DICE LIST ===================== */
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  padding: 8px;
+  border-radius: 8px;
+
+  background: rgba(90,130,255,.08);
+
+  margin-bottom: 6px;
+}
+
+
+/* ===================== ANSWER REVEAL BOX ===================== */
+
+#leaderAnswerBox {
+  margin-top: 12px;
+  color: #7dd3fc;
+  font-weight: 500;
+
+}
+/* ===================== iPHONE STYLE TIMER WHEEL ===================== */
+
+.wheelTimer {
+  height: 120px;
+  overflow-y: scroll;
+  scroll-snap-type: y mandatory;
+
+  border-radius: 12px;
+
+  background: rgba(10,18,45,.6);
+  border: 1px solid rgba(120,160,255,.25);
+
+  text-align: center;
+  font-size: 16px;
+  font-weight: 500;
+
+  position: relative;
+}
+
+.wheelTimer div {
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  scroll-snap-align: center;
+
+  opacity: .5;
+}
+
+.wheelTimer div.selected {
+  opacity: 1;
+  font-size: 20px;
+  color: #8fb3ff;
+}
+
+/* invisible spacing rows */
+
+.wheelTimer .spacer {
+  height: 40px;
+}
